@@ -22,6 +22,10 @@ Tiers: verified means public, private means real and shown on a call, employer m
 - Motorway auth split, +7% top of funnel conversion (reported).
 - Deliveroo care automation, CSAT doubled and handling time halved (reported).
 
+## Playable version
+
+The same portfolio as a small 3D game built with Blender and Unity: fly an agent across four islands, clear the four case files, then take them to review. Phone first. https://aashir.net/play
+
 ## Engagement
 
 - Diagnostic call: 45 minutes, no charge.

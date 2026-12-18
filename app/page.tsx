@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Console } from "@/components/console";
 import { Footer } from "@/components/footer";
+import { PlayCard } from "@/components/play-card";
 import { Reveal } from "@/components/reveal";
 import { ScreeningRun } from "@/components/screening-run";
 import { Terminals } from "@/components/terminals";
@@ -88,6 +89,15 @@ export default function Home() {
                 >
                   Let&apos;s work together
                 </TrackedLink>
+                <TrackedLink
+                  event="play_open"
+                  data={{ from: "hero" }}
+                  href="/play"
+                  className="label inline-flex items-center gap-2 rounded-full border border-clear/50 px-6 py-4 text-clear transition-colors hover:border-clear"
+                >
+                  <span aria-hidden className="pulse anim h-2 w-2 rounded-full bg-clear" />
+                  Play it in 3D
+                </TrackedLink>
               </div>
               <div className="fade-in max-w-[640px]" style={{ ["--d" as string]: "1100ms" }}>
                 <Console />
@@ -172,6 +182,8 @@ export default function Home() {
               );
             })}
           </div>
+
+          <PlayCard />
 
           <ul data-reveal className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-3">
             <li className="label text-mute">Also</li>

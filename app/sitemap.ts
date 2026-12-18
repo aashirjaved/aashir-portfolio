@@ -8,5 +8,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: site.url, lastModified: now, priority: 1 },
     ...cases.map((c) => ({ url: `${site.url}/work/${c.slug}`, lastModified: now, priority: 0.8 })),
     { url: `${site.url}/cv`, lastModified: now, priority: 0.6 },
+    { url: `${site.url}/play`, lastModified: now, priority: 0.7 },
   ];
 }

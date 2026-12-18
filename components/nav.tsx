@@ -8,6 +8,7 @@ const items = [
   { label: "About", href: "/#about" },
   { label: "Process", href: "/#process" },
   { label: "Contact", href: "/#contact" },
+  { label: "Play", href: "/play" },
 ];
 
 export function Nav() {
